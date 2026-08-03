@@ -88,6 +88,7 @@ export default function SajuForm({ onSubmit, isLoading }: SajuFormProps) {
       birthHour: unknownTime ? null : birthHour,
       relationshipStatus: relationshipStatus as RelationshipStatus,
       phone,
+      email: "",
     });
   };
 
